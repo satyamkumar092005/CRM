@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRM Analytics</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<style>
+    .img{
+        border-radius: 50%;
+        padding-left: 2px;
+        border-radius: 50%; /* Makes the logo round */
+    transition: transform 0.3s ease, filter 0.3s ease, box-shadow 0.3s ease;
+    filter: grayscale(100%); 
+    }
+
+    .img:hover {
+    transform: scale(1.1); /* Slightly increase size */
+    filter: grayscale(0%); /* Remove black & white effect */
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.5); /* Adds a glow */
+}
+    .to{
+        font-family: 'Nunito', sans-serif;
+
+
+    }
+</style>
+</head>
+<body class="bg-gray-900 text-white">
+<!--navv-->
+<header class="bg-gray-800">
+    <div class="w-full h-18 flex justify-between items-center px-6 py-4 md:px-2">
+        <div class="flex items-center">
+            <img src="logo.jpg" alt="CRM Logo" class="h-13 w-12  img">
+            <nav class="ml-10 space-x-4">
+                <a href="./indexx.html" class="to text-1xl text-white hover:text-gray-400">Dashboard</a>
+                <a href="#" class="to text-1xl text-white hover:text-gray-400">Clients</a>
+                <a href="#" class="to  text-1xl text-white hover:text-gray-400">Reports</a>
+                <a href="#" class="to  text-1xl text-white hover:text-gray-400">Support</a>
+            </nav>
+        </div>
+        <div class="ml-auto flex items-center space-x-6">
+            <a href="#" class=" to text-white hover:text-gray-400">Contact Us</a>
+            <a href="#" class="to text-white hover:text-gray-400">Sign In</a>
+            <a href="#" class="to bg-white text-gray-800 px-6 py-3 rounded-full hover:bg-gray-200">Get Started</a>
+        </div>
+    </div>
+</header>
+
+<body class="bg-gray-900 text-white">
+    <div class="container mx-auto p-8">
+        <h1 class="text-3xl font-bold mb-6">CRM Analytics Dashboard</h1>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Sales Chart -->
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <h2 class="text-xl font-bold mb-4">Sales Trends</h2>
+                <canvas id="salesChart"></canvas>
+            </div>
+
+            <!-- Lead Conversion -->
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <h2 class="text-xl font-bold mb-4">Lead Conversion Rate</h2>
+                <canvas id="leadChart"></canvas>
+            </div>
+
+            <!-- Revenue Growth -->
+            <div class="bg-gray-800 p-6 rounded-lg">
+                <h2 class="text-xl font-bold mb-4">Revenue Growth</h2>
+                <canvas id="revenueChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Sales Trends Chart
+        const salesCtx = document.getElementById('salesChart').getContext('2d');
+        new Chart(salesCtx, {
+            type: 'line',
+            data: {
+                labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+                datasets: [{
+                    label: 'Sales',
+                    data: [3000, 4000, 5000, 7000, 8000, 10000],
+                    borderColor: 'rgb(75, 192, 192)',
+                    fill: false
+                }]
+            }
+        });
+
+        // Lead Conversion Chart
+        const leadCtx = document.getElementById('leadChart').getContext('2d');
+        new Chart(leadCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Converted', 'Not Converted'],
+                datasets: [{
+                    data: [60, 40],
+                    backgroundColor: ['#4CAF50', '#F44336']
+                }]
+            }
+        });
+
+        // Revenue Growth Chart
+        const revenueCtx = document.getElementById('revenueChart').getContext('2d');
+        new Chart(revenueCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Q1', 'Q2', 'Q3', 'Q4'],
+                datasets: [{
+                    label: 'Revenue ($)',
+                    data: [20000, 25000, 30000, 40000],
+                    backgroundColor: 'rgb(255, 205, 86)'
+                }]
+            }
+        });
+    </script>
+    <div id="google_translate_element"></div>
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement({
+          pageLanguage: 'en',
+          includedLanguages: 'en,hi,te,ta,bn,gu,mr,kn,ml,pa,ur',
+          layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+        }, 'google_translate_element');
+      }
+    </script>
+    <script type="text/javascript"
+      src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    
+</body>
+</html>

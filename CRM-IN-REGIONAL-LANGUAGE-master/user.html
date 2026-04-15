@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRM - Home</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+
+    <style>
+    
+        #particles-js {
+            position: fixed;
+            width: 100%;
+            height: 100vh;
+            background: #1d1b30; 
+            z-index: -1;
+        }
+
+        .img {
+            border-radius: 50%;
+            padding-left: 2px;
+            transition: transform 0.3s ease, filter 0.3s ease, box-shadow 0.3s ease;
+            filter: grayscale(100%);
+        }
+
+        .img:hover {
+            transform: scale(1.1);
+            filter: grayscale(0%);
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+        }
+
+        .to {
+            font-family: 'Nunito', sans-serif;
+        }
+        #particles-js {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    background-color: #1a202c; /* Set your background color */
+    z-index: -1;
+}
+
+
+
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+    <!--NAVBAR-->
+    <!-- Background animation contaer -->
+    <div id="particles-js" class="bg-gray-100"></div>
+
+    <!-- CRM Content -->
+    <div class="w-full">
+        <header class="bg-gray-800">
+            <div class="w-full h-18 flex justify-between items-center px-6 py-4 md:px-2">
+                <div class="flex items-center">
+                    <img src="logo.jpg" alt="CRM Logo" class="h-13 w-12 img">
+                    <nav class="ml-10 space-x-4">
+                        <a href="./indexx.html" class="to text-1xl text-white hover:text-gray-400">Dashboard</a>
+                        <a href="#" class="to text-1xl text-white hover:text-gray-400">Clients</a>
+                        <a href="#" class="to text-1xl text-white hover:text-gray-400">Reports</a>
+                        <a href="#" class="to text-1xl text-white hover:text-gray-400">Support</a>
+                    </nav>
+                </div>
+                <div class="flex items-center space-x-6">
+                    <a href="#" class="text-white hover:text-gray-400">Profile</a>
+                    <a href="./logout.html" class="bg-red-500 text-white px-6 py-2 rounded-full hover:bg-red-400">Logout</a>
+                </div>
+            </div>
+        </header>
+<!--NAVBAR-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRM Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900">
+    <div class="flex h-screen">
+        <!-- Sidebar -->
+        <aside class="w-64 bg-grey-900 text-White p-5">
+            <h1 class="text-2xl font-bold">CRM Dashboard</h1>
+            <nav class="mt-5">
+                <ul>
+                    <li class="py-2"><a href="./index.html" class="block hover:bg-white-700 p-2 rounded">Dashboard</a></li>
+                    <li class="py-2"><a href="./customer.html" class="block hover:bg-white-700 p-2 rounded">Customers</a></li>
+                    <li class="py-2"><a href="./lead.html" class="block hover:bg-white-700 p-2 rounded">Leads</a></li>
+                    <li class="py-2"><a href="./report.html" class="block hover:bg-white-700 p-2 rounded">Reports</a></li>
+                    <li class="py-2"><a href="./setting.html" class="block hover:bg-white-700 p-2 rounded">Settings</a></li>
+                    <li class="py-2 mt-5 border-t border-blue-700"><a href="logout.html" class="block hover:bg-red-700 p-2 rounded">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="flex-1 p-6">
+            <h2 class="text-3xl font-bold mb-4">Welcome, User!</h2>
+            
+            <!-- Stats Overview -->
+            <div class="grid grid-cols-3 gap-4">
+                <div class="bg-grey-900 text-white p-5 rounded shadow">
+                    <h3 class="text-lg font-semibold">Total Customers</h3>
+                    <p class="text-2xl font-bold">120</p>
+                </div>
+                <div class="bg-grey-900 text-white p-5 rounded shadow">
+                    <h3 class="text-lg font-semibold">New Leads</h3>
+                    <p class="text-2xl font-bold">25</p>
+                </div>
+                <div class="bg-grey-900 text-white p-5 rounded shadow">
+                    <h3 class="text-lg font-semibold">Pending Tasks</h3>
+                    <p class="text-2xl font-bold">8</p>
+                </div>
+            </div>
+            
+            <!-- Recent Activities -->
+            <div class="mt-6 bg-grey-900 text-white p-5 rounded shadow">
+                <h3 class="text-xl font-semibold mb-3">Recent Activities</h3>
+                <ul>
+                    <li class="border-b py-2">New customer added: <strong>John Doe</strong></li>
+                    <li class="border-b py-2">Follow-up scheduled with <strong>Alice</strong></li>
+                    <li class="py-2">Lead converted: <strong>Mike Johnson</strong></li>
+                </ul>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
+<div id="google_translate_element"></div>
+<script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+      pageLanguage: 'en',
+      includedLanguages: 'en,hi,te,ta,bn,gu,mr,kn,ml,pa,ur',
+      layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+    }, 'google_translate_element');
+  }
+</script>
+<script type="text/javascript"
+  src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+            
+    
+
+</body>
+</html>

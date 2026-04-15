@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore CRM Features</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet">
+    <style>
+        .img{
+            border-radius: 50%;
+            padding-left: 2px;
+            border-radius: 50%; /* Makes the logo round */
+        transition: transform 0.3s ease, filter 0.3s ease, box-shadow 0.3s ease;
+        filter: grayscale(100%); 
+        }
+
+        .img:hover {
+        transform: scale(1.1); /* Slightly increase size */
+        filter: grayscale(0%); /* Remove black & white effect */
+        box-shadow: 0 0 15px rgba(255, 255, 255, 0.5); /* Adds a glow */
+    }
+        .to{
+            font-family: 'Nunito', sans-serif;
+
+
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+<!--navv-->
+    <header class="bg-gray-800">
+        <div class="w-full h-18 flex justify-between items-center px-6 py-4 md:px-2">
+            <div class="flex items-center">
+                <img src="logo.jpg" alt="CRM Logo" class="h-13 w-12  img">
+                <nav class="ml-10 space-x-4">
+                    <a href="./indexx.html" class="to text-1xl text-white hover:text-gray-400">Dashboard</a>
+                    <a href="#" class="to text-1xl text-white hover:text-gray-400">Clients</a>
+                    <a href="#" class="to  text-1xl text-white hover:text-gray-400">Reports</a>
+                    <a href="#" class="to  text-1xl text-white hover:text-gray-400">Support</a>
+                </nav>
+            </div>
+            <div class="ml-auto flex items-center space-x-6">
+                <a href="#" class=" to text-white hover:text-gray-400">Contact Us</a>
+                <a href="#" class="to text-white hover:text-gray-400">Sign In</a>
+                <a href="#" class="to bg-white text-gray-800 px-6 py-3 rounded-full hover:bg-gray-200">Get Started</a>
+            </div>
+        </div>
+    </header>
+
+    
+    <!--nav-->
+
+    <!-- Hero Section -->
+    <section class="text-center py-16">
+        <h1 class="text-4xl font-bold mb-4">Discover Powerful CRM Features</h1>
+        <p class="text-lg text-gray-300">Organize leads, automate workflows, and boost sales efficiency.</p>
+    </section>
+
+    <!-- Feature Section -->
+    <div class="container mx-auto px-6 py-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Feature 1 -->
+        <div class="bg-gray-800 p-6 rounded-lg">
+            <i class="fas fa-users text-4xl text-blue-400 mb-4"></i>
+            <h2 class="text-xl font-bold mb-2">Lead Management</h2>
+            <p>Track leads, assign follow-ups, and improve conversion rates.</p>
+        </div>
+        <!-- Feature 2 -->
+        <div class="bg-gray-800 p-6 rounded-lg">
+            <i class="fas fa-chart-line text-4xl text-green-400 mb-4"></i>
+            <h2 class="text-xl font-bold mb-2">Sales Pipeline</h2>
+            <p>Visualize your sales progress with our intuitive dashboard.</p>
+        </div>
+        <!-- Feature 3 -->
+        <div class="bg-gray-800 p-6 rounded-lg">
+            <i class="fas fa-cogs text-4xl text-yellow-400 mb-4"></i>
+            <h2 class="text-xl font-bold mb-2">Automation Tools</h2>
+            <p>Automate emails, task reminders, and sales reports.</p>
+        </div>
+    </div>
+
+    <!-- Walkthrough Section -->
+    <section class="text-center py-16 bg-gray-800">
+        <h2 class="text-3xl font-bold mb-6">How to Get Started</h2>
+        <div class="flex flex-col md:flex-row justify-center space-x-4">
+            <div class="bg-gray-700 p-6 rounded-lg">
+                <i class="fas fa-user-plus text-3xl text-blue-300 mb-2"></i>
+                <p class="font-bold">1. Add Leads</p>
+            </div>
+            <div class="bg-gray-700 p-6 rounded-lg">
+                <i class="fas fa-tasks text-3xl text-green-300 mb-2"></i>
+                <p class="font-bold">2. Manage Sales</p>
+            </div>
+            <div class="bg-gray-700 p-6 rounded-lg">
+                <i class="fas fa-chart-pie text-3xl text-yellow-300 mb-2"></i>
+                <p class="font-bold">3. Analyze Performance</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <div class="text-center py-16">
+        <a href="manage.html" class="bg-blue-600 text-white px-6 py-3 rounded-full hover:bg-blue-500">
+            Start Managing Leads
+        </a>
+    </div>
+    <div id="google_translate_element"></div>
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement({
+          pageLanguage: 'en',
+          includedLanguages: 'en,hi,te,ta,bn,gu,mr,kn,ml,pa,ur',
+          layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+        }, 'google_translate_element');
+      }
+    </script>
+    <script type="text/javascript"
+      src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    
+</body>
+</html>

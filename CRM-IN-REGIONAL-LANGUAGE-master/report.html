@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        table { width: 100%; border-collapse: collapse; background: white; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background: #333; color: white; }
+    </style>
+    
+    </head>
+</head>
+<body class="bg-grey-900">
+    <h2>Reports</h2>
+    <table class="bg-grey-900">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Description</th>
+                <th>Date</th>
+            </tr>
+        </thead>
+        <tbody id="reportsTable"></tbody>
+    </table>
+
+    <script>
+        function loadReports() {
+            fetch('get_reports.php')
+                .then(response => response.json())
+                .then(reports => {
+                    const tableBody = document.getElementById("reportsTable");
+                    tableBody.innerHTML = "";
+                    reports.forEach(report => {
+                        tableBody.innerHTML += `
+                            <tr>
+                                <td>${report.id}</td>
+                                <td>${report.title}</td>
+                                <td>${report.description}</td>
+                                <td>${report.created_at}</td>
+                            </tr>`;
+                    });
+                });
+        }
+
+        window.onload = loadReports;
+    </script>
+    <div id="google_translate_element"></div>
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement({
+          pageLanguage: 'en',
+          includedLanguages: 'en,hi,te,ta,bn,gu,mr,kn,ml,pa,ur',
+          layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+        }, 'google_translate_element');
+      }
+    </script>
+    <script type="text/javascript"
+      src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+    
+</body>
+</html>
